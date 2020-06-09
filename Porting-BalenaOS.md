@@ -24,3 +24,7 @@ but if the build environment is already set up, the build step can be run withou
 source layers/poky/oe-init-build-env
 bitbake resin-image
 ```
+
+## meta-balena-<board family>
+
+This directory is a Yocto meta layer that provides Balena-specific configuration for the Yocto build.
